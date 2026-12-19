@@ -1,6 +1,6 @@
 # BlipHop
 
-A nearby, local-first pocket messenger for doodles, retro photos, and voice notes over **phone-to-phone Bluetooth** and **LoRa radio** — no internet, no accounts, no servers.
+A nearby, local-first pocket messenger for doodles, retro photos, and voice notes over **phone-to-phone Bluetooth** and **LoRa radio** — no servers, and no internet required.
 
 * **Website & Downloads:** [bliphop.app](https://bliphop.app)
 * **Open-Source Spec, E-Ink Firmware & Releases:** [github.com/BranOwl-Labs](https://github.com/BranOwl-Labs)
