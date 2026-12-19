@@ -1,0 +1,8 @@
+# BlipHop
+
+Off-grid pocket messenger for doodles, retro photos, and low-bitrate voice notes over **phone-to-phone Bluetooth** and **Meshtastic® LoRa** — no internet, no accounts, no servers.
+
+* **Website & Downloads:** [bliphop.app](https://bliphop.app)
+* **Open-Source Spec, E-Ink Firmware & Releases:** [github.com/BranOwl-Labs](https://github.com/BranOwl-Labs)
+
+<sub>Developed by <strong>BranOwl Labs</strong>. BlipHop is an independent third-party app compatible with Meshtastic® and is not affiliated with or endorsed by Meshtastic LLC.</sub>
