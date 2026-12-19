@@ -1,6 +1,6 @@
 # BlipHop
 
-Off-grid pocket messenger for doodles, retro photos, and low-bitrate voice notes over **phone-to-phone Bluetooth** and **Meshtastic® LoRa** — no internet, no accounts, no servers.
+A nearby, local-first pocket messenger for doodles, retro photos, and voice notes over **phone-to-phone Bluetooth** and **Meshtastic® LoRa** — no internet, no accounts, no servers.
 
 * **Website & Downloads:** [bliphop.app](https://bliphop.app)
 * **Open-Source Spec, E-Ink Firmware & Releases:** [github.com/BranOwl-Labs](https://github.com/BranOwl-Labs)
